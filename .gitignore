@@ -1,6 +1,7 @@
 # Datos y modelos (no versionar por tamaño, mantener estructura)
 data/*
 !data/.gitkeep
+!data/README.md
 outputs/*
 !outputs/.gitkeep
 *.nii
@@ -54,3 +55,4 @@ lightning_logs/
 # Configs locales con credenciales
 .env
 *.local
+venv/
