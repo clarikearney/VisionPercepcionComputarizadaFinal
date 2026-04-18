@@ -1,0 +1,56 @@
+# Datos y modelos (no versionar por tamaño, mantener estructura)
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.raw
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs y experimentos
+*.log
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Configs locales con credenciales
+.env
+*.local
